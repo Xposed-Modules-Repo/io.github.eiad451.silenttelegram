@@ -8,6 +8,6 @@ License: GPL-3.0.
 
 Source code: https://github.com/Nep-Timeline/Re-Telegram (upstream, GPL-3.0, by Nep-Timeline / Sakion-Team). Drawer/settings injection adapted from TeleVip-LSPosed by mustafa1dev (GPL-3.0): https://github.com/mustafa1dev/TeleVip-LSPosed
 
-Complete corresponding source for each release, including every Silent change, is attached to that release as Silent-Telegram-<version>-source.zip, and builds with JDK 21 and Android SDK 34 via ./gradlew assembleRelease.
+Complete corresponding source for each release, including every Silent change, is attached to that release as a source zip asset (for example `Silent-Telegram-9.9-source.zip`), and builds with JDK 21 and Android SDK 34 via `./gradlew assembleRelease`.
 
 Author: eiad451
